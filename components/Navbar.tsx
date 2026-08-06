@@ -38,7 +38,9 @@ export default function Navbar() {
   // Lock body scroll when menu is open
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
-    return () => { document.body.style.overflow = ""; };
+    return () => {
+      document.body.style.overflow = "";
+    };
   }, [open]);
 
   const overlayVariants: Variants = {
@@ -74,7 +76,9 @@ export default function Navbar() {
       {/* Main bar */}
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled ? "bg-[#f7f6f2]/95 backdrop-blur-md shadow-sm" : "bg-transparent"
+          scrolled && !open
+            ? "bg-[#f7f6f2]/95 backdrop-blur-md shadow-sm"
+            : "bg-transparent"
         }`}
       >
         <div className="flex items-center justify-between px-5 py-5 mx-auto max-w-7xl sm:px-10">
