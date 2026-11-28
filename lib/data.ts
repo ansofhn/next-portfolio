@@ -29,7 +29,7 @@ export const baProjects: BAProject[] = [
   {
     id: "BA-002",
     title: "DIDX - mTOYOTA & DXMI Platform",
-    period: "Nov 2024 – Present",
+    period: "Nov 2024 – Aug 2026",
     role: "Business Analyst",
     scope: [
       "Customer-facing (mTOYOTA) platform",
