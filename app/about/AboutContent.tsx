@@ -7,7 +7,7 @@ const experience = [
   {
     company: "PT Astra Digital International",
     role: "Business Analyst",
-    period: "May 2023 – Present",
+    period: "May 2023 – Aug 2026",
     description:
       "Facilitated requirement gathering, produced FSD/BRD/UAC, and aligned business and engineering teams across automotive digital initiatives.",
     responsibilities: [
